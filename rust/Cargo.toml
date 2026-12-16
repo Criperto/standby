@@ -8,7 +8,7 @@ members = [
 [workspace.package]
 version = "0.6.0"
 edition = "2021"
-authors = ["Criperto (Tomas) <dev@criperto.com>"]
+authors = ["Criperto (Tomas) <135763274+Criperto@users.noreply.github.com>"]
 license = "GPL-3.0-or-later"
 
 [profile.release]

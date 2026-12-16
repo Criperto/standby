@@ -16,7 +16,7 @@ cargo run --manifest-path rust/Cargo.toml --bin standby-cli -- validate mi_prese
 
 # Convertir un preset de CripertoShell Lockscreen a StandBy (filtra password/power y adapta tokens a Material You)
 cargo run --manifest-path rust/Cargo.toml --bin standby-cli -- import-criperto \
-  /home/tomas/.config/quickshell/CripertoShell/modules/lockscreen/presets/default_liquidglass.json \
+  ~/.config/quickshell/CripertoShell/modules/lockscreen/presets/default_liquidglass.json \
   mi_liquidglass.json
 ```
 
